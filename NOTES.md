@@ -16,4 +16,4 @@ Without the `.env` deny rule, Claude could read real secrets (database URLs, API
 
 ## Verification
 
-Not yet done. In a fresh session I still need to run `/memory` to confirm `CLAUDE.md` is loaded and `/permissions` to confirm the rules show up, then update this note with the result.
+Done. `/memory` shows that the project `CLAUDE.md` is loaded, and `/permissions` shows the allow, ask and deny rules from `.claude/settings.json`. Both checks passed.
